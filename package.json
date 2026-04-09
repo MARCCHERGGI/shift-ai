@@ -8,6 +8,6 @@
   "keywords": ["ai", "llm", "api", "inference", "gemma", "qwen", "openai-compatible", "cheap-ai", "local-llm", "ai-api"],
   "author": "Marco Hergi <hergienterprises@gmail.com>",
   "license": "MIT",
-  "homepage": "https://shiftai-six.vercel.app",
-  "repository": { "type": "git", "url": "https://github.com/marconyc/shift-ai" }
+  "homepage": "https://github.com/MARCCHERGGI/shift-ai",
+  "repository": { "type": "git", "url": "https://github.com/MARCCHERGGI/shift-ai" }
 }
