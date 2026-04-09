@@ -1,0 +1,13 @@
+{
+  "name": "shift-ai",
+  "version": "1.0.0",
+  "description": "Cheap, fast AI inference API. OpenAI-compatible. 4 models. $2 for 1000 requests.",
+  "main": "index.mjs",
+  "bin": { "shift-ai": "./cli.mjs" },
+  "type": "module",
+  "keywords": ["ai", "llm", "api", "inference", "gemma", "qwen", "openai-compatible", "cheap-ai", "local-llm", "ai-api"],
+  "author": "Marco Hergi <hergienterprises@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://shiftai-six.vercel.app",
+  "repository": { "type": "git", "url": "https://github.com/marconyc/shift-ai" }
+}
